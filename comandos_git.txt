@@ -1,0 +1,16 @@
+1-pwd - mostra o caminho dos diretórios;
+2-clear - limpa a área do shell;
+3-ls - lista diretórios e arquvos do diretório que se encontra;
+4-ls -a - lista todos arquivos ocultos também;
+5-cd - muda(navega) entre os diretórios;
+6-mkdir <nome_do_diretório> - cria um diretório;
+7-git config --global --list - mostra o valor das variáveis git;
+8-git config --global user.name "<nome>" dá o valor para variável user.name;
+9-git config --global user.email "<email>" dá o valor para variável user.email;
+10-git init -b "<nome_da_branch>" - inicia o repositório local com uma branch nominada junto;
+11-git status - mostra a situação do diretório de trabalho e da área de preparação;
+12-git add <nome_do_arquivo> - adiciona na área de preparação uma cópia(rascunho) do arquivo que será commit;
+13-git add <nome_do_arquivo> <nome_do_arquivo> ...;
+14-git add -A;
+15-git commit -m "<mensagem>" - salva uma versão do projeto (dentro do repositório local, é o diretório objects);
+16-git log - apresenta o histórico de commit em ordem ascendente; 
