@@ -14,3 +14,6 @@
 14-git add -A;
 15-git commit -m "<mensagem>" - salva uma versão do projeto (dentro do repositório local, é o diretório objects);
 16-git log - apresenta o histórico de commit em ordem ascendente; 
+17-git cat-file -p <hash_de_commit> - isso mostra que é o commit pai;
+18-git branch - lista as branch;
+19-git branch <nome_nova_ranch>;
