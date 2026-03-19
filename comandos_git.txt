@@ -17,3 +17,5 @@
 17-git cat-file -p <hash_de_commit> - isso mostra que é o commit pai;
 18-git branch - lista as branch;
 19-git branch <nome_nova_ranch>;
+20-git checkout <nome_da_branch>;
+21-git switch <nome_da_branch>;
