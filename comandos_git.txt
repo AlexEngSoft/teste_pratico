@@ -16,6 +16,10 @@
 16-git log - apresenta o histórico de commit em ordem ascendente; 
 17-git cat-file -p <hash_de_commit> - isso mostra que é o commit pai;
 18-git branch - lista as branch;
-19-git branch <nome_nova_ranch>;
+19-git branch <nome_nova_branch>;
 20-git checkout <nome_da_branch>;
 21-git switch <nome_da_branch>;
+22-git log --all - mostra todos os commit que foram realizados;
+23-git checkout <hash_de_commit> - navega o HEAD para o commit(atenção que aqui não é aconselhado fazer alteração);
+24-git switch -c <nome_nova_branch> - comando cria e muda para a branch criada;
+25-git checkout -b <nome_da_branch> - comando cria e muda para a branch criada;
