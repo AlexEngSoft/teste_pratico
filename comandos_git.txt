@@ -23,3 +23,9 @@
 23-git checkout <hash_de_commit> - navega o HEAD para o commit(atenção que aqui não é aconselhado fazer alteração);
 24-git switch -c <nome_nova_branch> - comando cria e muda para a branch criada;
 25-git checkout -b <nome_da_branch> - comando cria e muda para a branch criada;
+26-git push - faz upload do commit da branch atual, caso tenha a branch upstream configurada;
+27-git remote add <nome_remoto_da_conexao><URL> - cria um nome para a URL do seu repositório remoto;
+28-git remote - lista todas as conexões do repositório local com o repositório remoto;
+29-git remote -v - apresenta todos os nomes_remotos com sua respectiva URL;
+30-git push <nome_remoto_da_conexao><nome_branch> - faz o envio dos commits que estão no histórico da branch especificada<nome_branch>;
+31-git branch --all - mostra todas as branchs inclusive as branchs de rastreamento remoto;
